@@ -7,11 +7,11 @@ I wanted to explore whether students who spend more time online also feel like t
 I analyzed survey data using Python and created visualizations to look at relationships between time spent online and perceptions of technology.
 
 ## My Charts
-![Chart 1](static/imgs/chart1.png)
+![Chart 1](/comp110-site/static/imgs/chart1.png)
 
-![Chart 2](static/imgs/chart2.png)
+![Chart 2](/comp110-site/static/imgs/chart2.png)
 
-![Chart 3](static/imgs/chart3.png)
+![Chart 3](/comp110-site/static/imgs/chart3.png)
 
 ## My Conclusion
 Based on my analysis, I found that students who spend more time online tend to (explain what you actually saw from your data). This suggests that technology usage may influence how students perceive its impact on their lives.
