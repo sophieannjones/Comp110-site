@@ -1,13 +1,17 @@
----
-# Do not edit the text between these lines!
-layout: default
----
+# COMP110 Data Analysis Project
 
-# This is a big header
+## My Idea
+I wanted to explore whether students who spend more time online also feel like technology impacts them differently.
 
-<!-- This is a comment. Below, you'll see code for inserting an image. To make this image appear, update <custom-path>. To add an image, save it inside the imgs folder of this repository. -->
-<img src="<custom-path>/static/imgs/logo.png" alt="Image of Comp110 rainbow logo. "  width="500"/>
+## My Analysis
+I analyzed survey data using Python and created visualizations to look at relationships between time spent online and perceptions of technology.
 
-## This is a small header
+## My Charts
+![Chart 1](static/imgs/chart1.png)
 
-This is basic paragraph text.
+![Chart 2](static/imgs/chart2.png)
+
+![Chart 3](static/imgs/chart3.png)
+
+## My Conclusion
+Based on my analysis, I found that students who spend more time online tend to (explain what you actually saw from your data). This suggests that technology usage may influence how students perceive its impact on their lives.
